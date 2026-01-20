@@ -1,0 +1,13 @@
+node_modules/
+Frontend/node_modules/
+Backend/node_modules/
+
+.env
+.env.*
+
+dist/
+build/
+
+*.log
+*.docx
+*.txt
